@@ -1,0 +1,8 @@
+numpy==1.21.6
+scipy==1.7.3
+scikit-learn==0.24.2
+joblib==1.1.1
+threadpoolctl==3.1.0
+fastapi==0.115.6
+pydantic==2.10.4
+uvicorn==0.34.0
